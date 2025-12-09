@@ -1,4 +1,99 @@
 # OCR and PII Extraction Pipeline for Handwritten Documents
+Inputs Images:-
+![page_30](https://github.com/user-attachments/assets/2dbca6df-d338-4d13-b039-a28d525596b6)
+Outputs:-
+<img width="1461" height="606" alt="image" src="https://github.com/user-attachments/assets/b9aa7b6d-dc3d-4293-9f05-adc438eb6233" />
+
+Output Jason File:-
+{
+    "Text": "P No OF MEDICAL SCIENCES SUM HOSPITAL PLAN OF INSTITUTE Faculty of Medical Sciences ina M siesta ANUSANDHAN DEEMED TO BE UNIVERSITY K baling naga Bhubaneswar mil PROGRESS REPORT Age Sex Restraints patient Name N the Y Bed No hid No kept Invesligalicn advised i'd No cB add see PROGRESS NOTES TREATMENTIADVICE DATE TIME kit of V Lr din a dir p need TWIfTrIN k T pr too m TI v of pcusunauyt Jut T lug Ln L camp sang mental Blnnvidu real enroll Duylntiol y U is V of I TUt Isamuam fad p IN pAn R roily lavinia Tl i LU it its me take up up ma eD no c T bun R w T the twit up of to n let love Corsiislcncy normal sort try pie Liquid Type normal diabetic Low so to other PevontveCare To n i f Relgieiices TL taxi c Resident signature Ci FIll panic up fatter mobile No prut we amen Dale ionize tax moufntpn cold the CARE kudu up navy reason TrejiIert in lily it m in alert aft vacs p ok Tube Feeds facing k reason punch try won deep hack jams Lu consultant signature Full name lin die Te",
+    "PII": [
+        {
+            "type": "ORG",
+            "value": "INSTITUTE Faculty of Medical Sciences"
+        },
+        {
+            "type": "ORG",
+            "value": "ANUSANDHAN DEEMED TO BE UNIVERSITY K"
+        },
+        {
+            "type": "PERSON",
+            "value": "Bhubaneswar"
+        },
+        {
+            "type": "PERSON",
+            "value": "Invesligalicn"
+        },
+        {
+            "type": "PERSON",
+            "value": "V Lr"
+        },
+        {
+            "type": "PERSON",
+            "value": "Jut"
+        },
+        {
+            "type": "ORG",
+            "value": "Ln L"
+        },
+        {
+            "type": "ORG",
+            "value": "Blnnvidu"
+        },
+        {
+            "type": "ORG",
+            "value": "Duylntiol"
+        },
+        {
+            "type": "ORG",
+            "value": "ma eD"
+        },
+        {
+            "type": "ORG",
+            "value": "PevontveCare"
+        },
+        {
+            "type": "ORG",
+            "value": "Relgieiices TL"
+        },
+        {
+            "type": "PERSON",
+            "value": "Ci FIll"
+        },
+        {
+            "type": "ORG",
+            "value": "Dale"
+        },
+        {
+            "type": "ORG",
+            "value": "CARE"
+        },
+        {
+            "type": "ORG",
+            "value": "navy"
+        },
+        {
+            "type": "ORG",
+            "value": "TrejiIert"
+        },
+        {
+            "type": "PERSON",
+            "value": "Lu"
+        },
+        {
+            "type": "PERSON",
+            "value": "Full"
+        },
+        {
+            "type": "PERSON",
+            "value": "lin"
+        }
+    ]
+}
+
+
+
+
 
 ## Project Description
 This project implements an end-to-end pipeline for Optical Character Recognition (OCR) and Personally Identifiable Information (PII) extraction from handwritten JPEG documents. The system is designed to process various handwritten styles, including clinic-style notes, forms, and prescriptions, and to accurately identify sensitive information while ensuring data privacy.
