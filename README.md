@@ -117,10 +117,7 @@ The pipeline follows a sequential process:
 ## Setup and Installation
 
 ### 1. Clone the Repository (if applicable)
-```bash
-git clone <repository_url>
-cd <repository_directory>
-```
+
 
 ### 2. Install Required Python Libraries
 Ensure you have Python (3.8+) installed. Then, install the necessary libraries using pip:
